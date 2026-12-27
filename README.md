@@ -1,5 +1,7 @@
 # Cookie Cats gate experiment: should the gate move from level 30 to 40?
 
+**[Open the live dashboard](https://ishita-agrawal22.github.io/cookie-cats-ab-test/output/dashboard.html)**
+
 A personal project that analyses a public A/B test of 90,189 mobile game players and ends in a decision.
 
 Cookie Cats is a puzzle game by Tactile Entertainment. At certain levels a gate makes players wait or pay before they continue. The test put new players at random into two groups: the first gate at level 30 (control) or at level 40 (treatment).
@@ -30,7 +32,7 @@ Cookie Cats is a puzzle game by Tactile Entertainment. At certain levels a gate 
 
 ## Dashboard
 
-[`output/dashboard.html`](output/dashboard.html) is one offline file. Download it and open it in a browser. It has six sections: decision, trust checks, retention with a live shuffle test, who saw a gate, rounds played, and a planner for a rerun.
+[`output/dashboard.html`](output/dashboard.html) is one file that also works offline. [Open it live](https://ishita-agrawal22.github.io/cookie-cats-ab-test/output/dashboard.html). It has six sections: decision, trust checks, retention with a live shuffle test, who saw a gate, rounds played, and a planner for a rerun.
 
 ![Players by rounds near the gates](output/images/rounds_near_gate.png)
 
